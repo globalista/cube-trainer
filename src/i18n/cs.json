@@ -1,0 +1,335 @@
+{
+  "app": {
+    "title": "cube-trainer",
+    "subtitle": "Knihovna algoritmů pro hlavolamy"
+  },
+  "nav": {
+    "home": "Domů",
+    "cube2x2": "Kostka 2×2",
+    "cube3x3": "Kostka 3×3",
+    "megaminx": "Megaminx",
+    "beginner": "Začátečník (LBL)",
+    "cfop": "CFOP (Fridrich)",
+    "ortega": "Ortega",
+    "cross": "Kříž",
+    "f2l": "F2L — První 2 vrstvy",
+    "oll": "OLL — Orientace",
+    "pll": "PLL — Permutace"
+  },
+  "home": {
+    "hero": "Nauč se luštit hlavolamy",
+    "heroSub": "Interaktivní 3D vizualizace, animace algoritmů a postupy krok za krokem",
+    "explore": "Začít luštit",
+    "puzzles": "Hlavolamy",
+    "cube2x2Desc": "Pocket Cube — ideální pro začátečníky",
+    "cube3x3Desc": "Klasická Rubikova kostka — od začátečníka po pokročilého",
+    "megaminxDesc": "Dvanáctistěn — pro odvážné luštitele"
+  },
+  "puzzle": {
+    "methods": "Metody řešení",
+    "algorithms": "Algoritmy",
+    "tutorial": "Průvodce krok za krokem",
+    "notation": "Notace tahů",
+    "play": "Přehrát",
+    "pause": "Pauza",
+    "reset": "Reset",
+    "stepForward": "Další krok",
+    "stepBack": "Předchozí krok",
+    "speed": "Rychlost",
+    "scramble": "Zamíchat"
+  },
+  "common": {
+    "language": "Jazyk",
+    "darkMode": "Tmavý režim",
+    "lightMode": "Světlý režim",
+    "loading": "Načítání...",
+    "back": "Zpět",
+    "copy": "Kopírovat",
+    "copied": "Zkopírováno!"
+  },
+  "puzzleLabel": {
+    "cube-2x2": "Kostka 2×2",
+    "cube-3x3": "Kostka 3×3",
+    "megaminx": "Megaminx"
+  },
+  "methodLabel": {
+    "beginner": "Začátečník (LBL)",
+    "cross": "CFOP — Kříž (Cross)",
+    "f2l": "CFOP — F2L (První 2 vrstvy)",
+    "oll": "CFOP — OLL (Orientace)",
+    "pll": "CFOP — PLL (Permutace)",
+    "ortega": "Ortega"
+  },
+  "methodPage": {
+    "algorithmsCount": "{{count}} algoritmů",
+    "alternatives": "Alternativy",
+    "loadAlgorithm": "Načíst do přehrávače",
+    "playAlternative": "Přehrát alternativu",
+    "tutorialPlaceholder": "Obsah tutoriálu bude brzy doplněn — interaktivní průvodce krok za krokem s vysvětlením a animacemi.",
+    "sources": "Zdroje"
+  },
+  "algorithms": {
+    "f2l-01": {
+      "name": "F2L #1 — Easy insert",
+      "description": "Roh a hrana spojené, snadné vložení vpravo."
+    },
+    "f2l-02": {
+      "name": "F2L #2 — Easy insert (mirror)",
+      "description": "Zrcadlový případ #1 — vložení zleva."
+    },
+    "f2l-03": {
+      "name": "F2L #3 — Spojit a vložit",
+      "description": "Roh a hrana odpojené — spojit nahoře, pak vložit."
+    },
+    "f2l-04": {
+      "name": "F2L #4 — Spojit a vložit (mirror)",
+      "description": "Zrcadlový případ #3."
+    },
+    "f2l-05": {
+      "name": "F2L #5 — Roh dole, hrana nahoře",
+      "description": "Roh ve slotu, hrana v U — klasický sledgehammer."
+    },
+    "f2l-06": {
+      "name": "F2L #6 — Roh dole, hrana nahoře (mirror)",
+      "description": "Zrcadlový případ #5."
+    },
+    "f2l-07": {
+      "name": "F2L #7 — Roh dole správně",
+      "description": "Roh správně ve slotu, hrana v U."
+    },
+    "f2l-08": {
+      "name": "F2L #8 — Roh dole správně (mirror)",
+      "description": "Zrcadlo #7."
+    },
+    "f2l-09": {
+      "name": "F2L #9 — Roh otočený ve slotu",
+      "description": "Roh ve slotu otočený, hrana nahoře."
+    },
+    "f2l-10": {
+      "name": "F2L #10 — Roh otočený (mirror)",
+      "description": "Zrcadlo #9."
+    },
+    "f2l-11": {
+      "name": "F2L #11 — Roh nahoře, hrana uprostřed",
+      "description": "Roh v U s bílou nahoru, hrana ve slotu — opakovaný insert."
+    },
+    "f2l-12": {
+      "name": "F2L #12 — Roh nahoře, hrana uprostřed (2)",
+      "description": "Roh v U, hrana uprostřed — vytáhnout a přepárovat."
+    },
+    "f2l-13": {
+      "name": "F2L #13 — Hrana překlopená uprostřed",
+      "description": "Hrana překlopená ve slotu, roh s bílou vpředu."
+    },
+    "f2l-14": {
+      "name": "F2L #14 — Hrana překlopená (mirror)",
+      "description": "Zrcadlo #13."
+    },
+    "f2l-15": {
+      "name": "F2L #15 — Roh bílá vpředu, hrana uprostřed",
+      "description": "Roh s bílou vpředu nahoře, hrana ve slotu."
+    },
+    "f2l-16": {
+      "name": "F2L #16 — Roh bílá vpravo, hrana uprostřed",
+      "description": "Roh s bílou vpravo nahoře, hrana ve slotu."
+    },
+    "f2l-17": {
+      "name": "F2L #17 — Roh ven, hrana nahoře",
+      "description": "Roh bílou ven (vpravo), hrana v U — přepárovat."
+    },
+    "f2l-18": {
+      "name": "F2L #18 — Roh ven (mirror)",
+      "description": "Zrcadlo #17."
+    },
+    "f2l-19": {
+      "name": "F2L #19 — Dvojité spárování",
+      "description": "Roh bílou ven, hrana na protilehlé — dvojitý manévr."
+    },
+    "f2l-20": {
+      "name": "F2L #20 — Dvojité spárování (mirror)",
+      "description": "Zrcadlo #19."
+    },
+    "f2l-21": {
+      "name": "F2L #21 — Roh ven, hrana protilehlá",
+      "description": "Roh ven, hrana daleko — přesunout a spárovat."
+    },
+    "f2l-22": {
+      "name": "F2L #22 — Roh ven, hrana protilehlá (mirror)",
+      "description": "Zrcadlo #21."
+    },
+    "f2l-23": {
+      "name": "F2L #23 — Roh ven, spojen s hranou",
+      "description": "Roh a hrana spojené ale špatně orientované."
+    },
+    "f2l-24": {
+      "name": "F2L #24 — Roh ven, spojeno (mirror)",
+      "description": "Zrcadlo #23."
+    },
+    "f2l-25": {
+      "name": "F2L #25 — Roh ven, diagonální",
+      "description": "Roh ven, hrana diagonálně — přeskupení."
+    },
+    "f2l-26": {
+      "name": "F2L #26 — Diagonální (mirror)",
+      "description": "Zrcadlo #25."
+    },
+    "f2l-27": {
+      "name": "F2L #27 — Bílá nahoru, hrana vedle",
+      "description": "Bílá nahoru, hrana vedle — spárovat a vložit."
+    },
+    "f2l-28": {
+      "name": "F2L #28 — Bílá nahoru (mirror)",
+      "description": "Zrcadlo #27."
+    },
+    "f2l-29": {
+      "name": "F2L #29 — Bílá nahoru, hrana protilehlá",
+      "description": "Bílá nahoru, hrana na protilehlé straně."
+    },
+    "f2l-30": {
+      "name": "F2L #30 — Bílá nahoru, protilehlá (mirror)",
+      "description": "Zrcadlo #29."
+    },
+    "f2l-31": {
+      "name": "F2L #31 — Bílá nahoru, hrana spojená",
+      "description": "Bílá nahoru, pár spojený špatnou orientací."
+    },
+    "f2l-32": {
+      "name": "F2L #32 — Bílá nahoru, spojeno (mirror)",
+      "description": "Zrcadlo #31."
+    },
+    "f2l-33": {
+      "name": "F2L #33 — Bílá nahoru, spojené správně",
+      "description": "Bílá nahoru, pár spojen — dvouotáčkový insert."
+    },
+    "f2l-34": {
+      "name": "F2L #34 — Bílá nahoru, správně (mirror)",
+      "description": "Zrcadlo #33."
+    },
+    "f2l-35": {
+      "name": "F2L #35 — Bílá nahoru, hrana daleko",
+      "description": "Bílá nahoru, hrana na vzdálené pozici."
+    },
+    "f2l-36": {
+      "name": "F2L #36 — Bílá nahoru, daleko (mirror)",
+      "description": "Zrcadlo #35."
+    },
+    "f2l-37": {
+      "name": "F2L #37 — Bílá nahoru, opakování",
+      "description": "Opakovaný sexy move (R U R' U') ×3."
+    },
+    "f2l-38": {
+      "name": "F2L #38 — Bílá nahoru, opakování (mirror)",
+      "description": "Zrcadlo #37."
+    },
+    "f2l-39": {
+      "name": "F2L #39 — Oba ve slotu, spojené",
+      "description": "Roh i hrana ve správném slotu ale špatně orientované."
+    },
+    "f2l-40": {
+      "name": "F2L #40 — Oba ve slotu (mirror)",
+      "description": "Zrcadlo #39."
+    },
+    "f2l-41": {
+      "name": "F2L #41 — Oba ve slotu, prohozené",
+      "description": "Roh a hrana ve správném slotu, ale prohozené/otočené."
+    },
+    "ortega-oll-1": {
+      "name": "OLL — Všechny orientované",
+      "description": "Všechny 4 dílky horní vrstvy mají žlutou nahoře — přeskočit OLL."
+    },
+    "ortega-oll-2": {
+      "name": "OLL — Sune",
+      "description": "Jeden roh orientovaný, tři ne — jeden ze dvou „Sune\" případů."
+    },
+    "ortega-oll-3": {
+      "name": "OLL — Anti-Sune",
+      "description": "Jeden roh orientovaný — Anti-Sune."
+    },
+    "ortega-oll-4": {
+      "name": "OLL — Headlights (Pi)",
+      "description": "Dva sousední rohy orientované (vypadá jako „Pi\")."
+    },
+    "ortega-oll-5": {
+      "name": "OLL — Diagonála (Bruno)",
+      "description": "Dva protilehlé rohy orientované — diagonální případ."
+    },
+    "ortega-oll-6": {
+      "name": "OLL — „H\" (žádný orientovaný)",
+      "description": "Žádný roh nemá žlutou nahoře — „H\" případ."
+    },
+    "ortega-oll-7": {
+      "name": "OLL — „T\" (bowtie)",
+      "description": "Dva sousední rohy, ale „T\" vzor — vyřeší se Sune variantou."
+    },
+    "ortega-pbl-1": {
+      "name": "PBL — Solved",
+      "description": "Obě vrstvy vyřešené po OLL — hotovo!"
+    },
+    "ortega-pbl-2": {
+      "name": "PBL — Adj/Adj (sousední výměna obou)",
+      "description": "Sousední výměna na obou vrstvách — nejčastější PBL případ. Na každé vrstvě najdeš „blok\" (dvě stejné samolepky vedle sebe). Oba bloky musí být natočené dopředu."
+    },
+    "ortega-pbl-3": {
+      "name": "PBL — Diag/Diag (diagonální obou)",
+      "description": "Diagonální výměna na obou vrstvách — na žádné straně nenajdeš blok (žádné dvě stejné samolepky vedle sebe). Velmi krátký algoritmus."
+    },
+    "ortega-pbl-4": {
+      "name": "PBL — Adj nahoře, Diag dole",
+      "description": "Nahoře sousední výměna (blok vepředu), dole diagonální (žádný blok)."
+    },
+    "ortega-pbl-5": {
+      "name": "PBL — Diag nahoře, Adj dole",
+      "description": "Nahoře diagonální výměna (žádný blok), dole sousední (blok)."
+    },
+    "ortega-pbl-6": {
+      "name": "PBL — Pouze nahoře Adj",
+      "description": "Sousední výměna pouze nahoře, dole je vrstva složená. Pokud je to naopak (dole sousední, nahoře složeno), otoč kostku a použij tento algoritmus."
+    },
+    "category": {
+      "f2l-easy": {
+        "name": "1. Snadné případy",
+        "description": "Roh i hrana v horní vrstvě — 3-4 tahy, štěstí!"
+      },
+      "f2l-corner-bottom": {
+        "name": "2. Roh dole, hrana nahoře",
+        "description": "Roh je ve slotu (správně nebo otočený), hrana je v U vrstvě."
+      },
+      "f2l-corner-top-edge-mid": {
+        "name": "3. Roh nahoře, hrana uprostřed",
+        "description": "Roh v horní vrstvě, hrana ve středním řezu — nutno oba vytáhnout."
+      },
+      "f2l-corner-out": {
+        "name": "4. Roh bílou ven, hrana nahoře",
+        "description": "Roh s bílou mířící do strany (ne nahoru), hrana v U vrstvě."
+      },
+      "f2l-corner-up": {
+        "name": "5. Roh bílou nahoru, hrana nahoře",
+        "description": "Roh s bílou na vrchu (U), hrana v U vrstvě."
+      },
+      "f2l-both-in-slot": {
+        "name": "6. Oba ve slotu (špatně)",
+        "description": "Roh i hrana ve slotu, ale špatně — nutno vytáhnout a opravit."
+      },
+      "ortega-oll": {
+        "name": "Krok 2: OLL — Orientace horní vrstvy",
+        "description": "Naorientuj protější stranu k té, kterou jsi složil jako první. Výsledkem bude, že budeš mít složeny 2 protější stěny (např. žlutou a bílou). Vznikne ti jeden ze 7 případů."
+      },
+      "ortega-pbl": {
+        "name": "Krok 3: PBL — Permutace obou vrstev",
+        "description": "Jedním z 5 algoritmů prohoď dílky horní a spodní vrstvy zároveň. Při rozpoznávání sleduj, jestli máš na každé vrstvě „blok\" (dvě stejné samolepky vedle sebe). Každá vrstva bude buď složená, nebo v ní bude blok, nebo v ní blok nebude. U algoritmů si pohlídej správné natočení."
+      }
+    },
+    "ortega": {
+      "intro": "Ortega je relativně jednoduchá metoda pro 2×2 kostku, se kterou se dá dostat na velmi slušné časy. Potřebuješ celkem jen 12 algoritmů (některé z nich možná znáš z 3×3) a ti nejlepší s Ortegou skládají i pod 3 vteřiny. Metoda má jen 3 kroky: složíš jednu stěnu (bez ohledu na barvy po stranách), naorientuješ protější stěnu pomocí OLL algoritmů a nakonec jedním PBL algoritmem prohodíš dílky v obou vrstvách najednou.",
+      "step1": {
+        "title": "Krok 1 — První stěna",
+        "content": "Cílem prvního kroku je složit jednu stěnu — stačí, aby na jedné straně kostky byly 4 stejné samolepky. Na rozdíl od začátečnické metody ti tentokrát nemusí sedět barvy po stranách, takže je tento krok jednodušší a dá se zvládnout mnohem rychleji.",
+        "tip1": "Na 2×2 kostce se vyplatí být color neutral (barevně neutrální) — umět začít od kterékoliv barvy. Podívej se, která barva bude nejjednodušší, místo automatického začínání bílou.",
+        "tip2": "Inspekce je u 2×2 extrémně důležitá. Trénuj vymyšlení celé první stěny předtím, než začneš skládat. Až ti to půjde, zkus i předpovídat, které OLL ti vznikne."
+      },
+      "source": {
+        "fyft": "FYFT.cz — Jak složit 2×2 kostku metodou Ortega"
+      }
+    }
+  }
+}

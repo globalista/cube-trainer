@@ -1,0 +1,335 @@
+{
+  "app": {
+    "title": "cube-trainer",
+    "subtitle": "Puzzle Algorithm Library"
+  },
+  "nav": {
+    "home": "Home",
+    "cube2x2": "2×2 Cube",
+    "cube3x3": "3×3 Cube",
+    "megaminx": "Megaminx",
+    "beginner": "Beginner (LBL)",
+    "cfop": "CFOP (Fridrich)",
+    "ortega": "Ortega",
+    "cross": "Cross",
+    "f2l": "F2L — First 2 Layers",
+    "oll": "OLL — Orientation",
+    "pll": "PLL — Permutation"
+  },
+  "home": {
+    "hero": "Learn to Solve Puzzles",
+    "heroSub": "Interactive 3D visualization, algorithm animations, and step-by-step guides",
+    "explore": "Start Solving",
+    "puzzles": "Puzzles",
+    "cube2x2Desc": "Pocket Cube — perfect for beginners",
+    "cube3x3Desc": "Classic Rubik's Cube — from beginner to advanced",
+    "megaminxDesc": "Dodecahedron — for brave solvers"
+  },
+  "puzzle": {
+    "methods": "Solving Methods",
+    "algorithms": "Algorithms",
+    "tutorial": "Step-by-step Guide",
+    "notation": "Move Notation",
+    "play": "Play",
+    "pause": "Pause",
+    "reset": "Reset",
+    "stepForward": "Next Step",
+    "stepBack": "Previous Step",
+    "speed": "Speed",
+    "scramble": "Scramble"
+  },
+  "common": {
+    "language": "Language",
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode",
+    "loading": "Loading...",
+    "back": "Back",
+    "copy": "Copy",
+    "copied": "Copied!"
+  },
+  "puzzleLabel": {
+    "cube-2x2": "2×2 Cube",
+    "cube-3x3": "3×3 Cube",
+    "megaminx": "Megaminx"
+  },
+  "methodLabel": {
+    "beginner": "Beginner (LBL)",
+    "cross": "CFOP — Cross",
+    "f2l": "CFOP — F2L (First Two Layers)",
+    "oll": "CFOP — OLL (Orient Last Layer)",
+    "pll": "CFOP — PLL (Permute Last Layer)",
+    "ortega": "Ortega"
+  },
+  "methodPage": {
+    "algorithmsCount": "{{count}} algorithms",
+    "alternatives": "Alternatives",
+    "loadAlgorithm": "Load into player",
+    "playAlternative": "Play alternative",
+    "tutorialPlaceholder": "Tutorial content coming soon — interactive step-by-step guide with explanations and animations.",
+    "sources": "Sources"
+  },
+  "algorithms": {
+    "f2l-01": {
+      "name": "F2L #1 — Easy insert",
+      "description": "Corner and edge paired, simple right insert."
+    },
+    "f2l-02": {
+      "name": "F2L #2 — Easy insert (mirror)",
+      "description": "Mirror of #1 — insert from left."
+    },
+    "f2l-03": {
+      "name": "F2L #3 — Split & insert",
+      "description": "Corner and edge split — pair on top, then insert."
+    },
+    "f2l-04": {
+      "name": "F2L #4 — Split & insert (mirror)",
+      "description": "Mirror of #3."
+    },
+    "f2l-05": {
+      "name": "F2L #5 — Corner bottom, edge top",
+      "description": "Corner in slot, edge in U — classic sledgehammer."
+    },
+    "f2l-06": {
+      "name": "F2L #6 — Corner bottom, edge top (mirror)",
+      "description": "Mirror of #5."
+    },
+    "f2l-07": {
+      "name": "F2L #7 — Corner correct in slot",
+      "description": "Corner correctly placed, edge in U."
+    },
+    "f2l-08": {
+      "name": "F2L #8 — Corner correct in slot (mirror)",
+      "description": "Mirror of #7."
+    },
+    "f2l-09": {
+      "name": "F2L #9 — Corner twisted in slot",
+      "description": "Corner twisted in slot, edge in U."
+    },
+    "f2l-10": {
+      "name": "F2L #10 — Corner twisted (mirror)",
+      "description": "Mirror of #9."
+    },
+    "f2l-11": {
+      "name": "F2L #11 — Corner top, edge middle",
+      "description": "Corner in U white-up, edge in slot — repeated insert."
+    },
+    "f2l-12": {
+      "name": "F2L #12 — Corner top, edge middle (2)",
+      "description": "Corner in U, edge in middle — extract and re-pair."
+    },
+    "f2l-13": {
+      "name": "F2L #13 — Edge flipped in middle",
+      "description": "Edge flipped in slot, corner with white facing front."
+    },
+    "f2l-14": {
+      "name": "F2L #14 — Edge flipped (mirror)",
+      "description": "Mirror of #13."
+    },
+    "f2l-15": {
+      "name": "F2L #15 — Corner white-front, edge mid",
+      "description": "White-face-front corner in U, edge in middle slot."
+    },
+    "f2l-16": {
+      "name": "F2L #16 — Corner white-right, edge mid",
+      "description": "White-face-right corner in U, edge in slot."
+    },
+    "f2l-17": {
+      "name": "F2L #17 — Corner out, edge top",
+      "description": "Corner white-out (right), edge in U — re-pair."
+    },
+    "f2l-18": {
+      "name": "F2L #18 — Corner out (mirror)",
+      "description": "Mirror of #17."
+    },
+    "f2l-19": {
+      "name": "F2L #19 — Double pair",
+      "description": "Corner white-out, edge opposite — double maneuver."
+    },
+    "f2l-20": {
+      "name": "F2L #20 — Double pair (mirror)",
+      "description": "Mirror of #19."
+    },
+    "f2l-21": {
+      "name": "F2L #21 — Corner out, edge opposite",
+      "description": "Corner out, edge far — reposition and pair."
+    },
+    "f2l-22": {
+      "name": "F2L #22 — Corner out, edge opposite (mirror)",
+      "description": "Mirror of #21."
+    },
+    "f2l-23": {
+      "name": "F2L #23 — Corner out, paired with edge",
+      "description": "Corner and edge paired but wrong orientation."
+    },
+    "f2l-24": {
+      "name": "F2L #24 — Corner out, paired (mirror)",
+      "description": "Mirror of #23."
+    },
+    "f2l-25": {
+      "name": "F2L #25 — Corner out, diagonal",
+      "description": "Corner out, edge diagonal — re-routing."
+    },
+    "f2l-26": {
+      "name": "F2L #26 — Diagonal (mirror)",
+      "description": "Mirror of #25."
+    },
+    "f2l-27": {
+      "name": "F2L #27 — White up, edge beside",
+      "description": "White on top, edge beside — pair and insert."
+    },
+    "f2l-28": {
+      "name": "F2L #28 — White up (mirror)",
+      "description": "Mirror of #27."
+    },
+    "f2l-29": {
+      "name": "F2L #29 — White up, edge opposite",
+      "description": "White on top, edge on opposite side."
+    },
+    "f2l-30": {
+      "name": "F2L #30 — White up, opposite (mirror)",
+      "description": "Mirror of #29."
+    },
+    "f2l-31": {
+      "name": "F2L #31 — White up, edge connected",
+      "description": "White up, pair connected wrong orientation."
+    },
+    "f2l-32": {
+      "name": "F2L #32 — White up, connected (mirror)",
+      "description": "Mirror of #31."
+    },
+    "f2l-33": {
+      "name": "F2L #33 — White up, paired correctly",
+      "description": "White up, pair formed — double-turn insert."
+    },
+    "f2l-34": {
+      "name": "F2L #34 — White up, paired (mirror)",
+      "description": "Mirror of #33."
+    },
+    "f2l-35": {
+      "name": "F2L #35 — White up, edge away",
+      "description": "White up, edge on far position."
+    },
+    "f2l-36": {
+      "name": "F2L #36 — White up, away (mirror)",
+      "description": "Mirror of #35."
+    },
+    "f2l-37": {
+      "name": "F2L #37 — White up, repetitive",
+      "description": "Repeated sexy move (R U R' U') ×3."
+    },
+    "f2l-38": {
+      "name": "F2L #38 — White up, repetitive (mirror)",
+      "description": "Mirror of #37."
+    },
+    "f2l-39": {
+      "name": "F2L #39 — Both in slot, paired",
+      "description": "Both in correct slot but wrong orientation."
+    },
+    "f2l-40": {
+      "name": "F2L #40 — Both in slot (mirror)",
+      "description": "Mirror of #39."
+    },
+    "f2l-41": {
+      "name": "F2L #41 — Both in slot, swapped",
+      "description": "Corner and edge in correct slot but swapped/twisted."
+    },
+    "ortega-oll-1": {
+      "name": "OLL — All oriented",
+      "description": "All 4 top pieces have yellow on top — skip OLL."
+    },
+    "ortega-oll-2": {
+      "name": "OLL — Sune",
+      "description": "One corner oriented, three not — one of the two Sune cases."
+    },
+    "ortega-oll-3": {
+      "name": "OLL — Anti-Sune",
+      "description": "One corner oriented — Anti-Sune."
+    },
+    "ortega-oll-4": {
+      "name": "OLL — Headlights (Pi)",
+      "description": "Two adjacent corners oriented (Pi shape)."
+    },
+    "ortega-oll-5": {
+      "name": "OLL — Diagonal",
+      "description": "Two diagonal corners oriented."
+    },
+    "ortega-oll-6": {
+      "name": "OLL — \"H\" (none oriented)",
+      "description": "No corners have yellow on top — H case."
+    },
+    "ortega-oll-7": {
+      "name": "OLL — \"T\" (bowtie)",
+      "description": "Two adjacent corners but T-pattern — solved with Sune variant."
+    },
+    "ortega-pbl-1": {
+      "name": "PBL — Solved",
+      "description": "Both layers already solved after OLL — done!"
+    },
+    "ortega-pbl-2": {
+      "name": "PBL — Adj/Adj (adjacent swap both)",
+      "description": "Adjacent swap on both layers — the most common PBL case. Each layer has a \"bar\" (two same stickers next to each other). Both bars must face the front."
+    },
+    "ortega-pbl-3": {
+      "name": "PBL — Diag/Diag (diagonal both)",
+      "description": "Diagonal swap on both layers — no bar on any side (no two same stickers next to each other). Very short algorithm."
+    },
+    "ortega-pbl-4": {
+      "name": "PBL — Adj top, Diag bottom",
+      "description": "Adjacent swap on top (bar facing front), diagonal on bottom (no bar)."
+    },
+    "ortega-pbl-5": {
+      "name": "PBL — Diag top, Adj bottom",
+      "description": "Diagonal swap on top (no bar), adjacent on bottom (bar)."
+    },
+    "ortega-pbl-6": {
+      "name": "PBL — Top Adj only",
+      "description": "Adjacent swap on top only, bottom layer already solved. If it is the opposite (bottom adjacent, top solved), flip the cube and use this algorithm."
+    },
+    "category": {
+      "f2l-easy": {
+        "name": "1. Easy cases",
+        "description": "Corner and edge both in U layer — 3-4 moves, lucky cases!"
+      },
+      "f2l-corner-bottom": {
+        "name": "2. Corner in bottom, edge in top",
+        "description": "Corner already in its slot (correct or twisted), edge in U layer."
+      },
+      "f2l-corner-top-edge-mid": {
+        "name": "3. Corner in top, edge in middle",
+        "description": "Corner in U layer, edge in middle layer — need to extract both."
+      },
+      "f2l-corner-out": {
+        "name": "4. Corner pointing outwards, edge in top",
+        "description": "Corner with white facing sideways (not up), edge in U layer."
+      },
+      "f2l-corner-up": {
+        "name": "5. Corner pointing upwards, edge in top",
+        "description": "Corner with white on top (U face), edge in U layer."
+      },
+      "f2l-both-in-slot": {
+        "name": "6. Both in slot (wrong)",
+        "description": "Both corner and edge in slot but wrong — need to extract and fix."
+      },
+      "ortega-oll": {
+        "name": "Step 2: OLL — Orient Last Layer",
+        "description": "Orient the opposite face to the one you solved first. The result is two opposite faces solved (e.g. yellow and white). You will encounter one of 7 cases."
+      },
+      "ortega-pbl": {
+        "name": "Step 3: PBL — Permute Both Layers",
+        "description": "Use one of 5 algorithms to swap pieces in both layers at once. Look for \"bars\" (two same stickers next to each other) on each layer. Each layer is either solved, has a bar, or has no bar. Make sure both sides are correctly oriented before applying the algorithm."
+      }
+    },
+    "ortega": {
+      "intro": "Ortega is a relatively simple method for the 2×2 cube that can achieve impressive times. You need just 12 algorithms total (some of which you may already know from 3×3), and top solvers can get under 3 seconds with it. The method has only 3 steps: solve one face (ignoring side colors), orient the opposite face with OLL algorithms, and finally permute both layers at once with a PBL algorithm.",
+      "step1": {
+        "title": "Step 1 — First Face",
+        "content": "The goal of the first step is to solve one face — just make sure one side of the cube has 4 identical stickers. Unlike the beginner method, the side colors don't need to match this time, making this step easier and faster.",
+        "tip1": "On the 2×2 cube, it pays to be color neutral — able to start from any color. Look for the easiest color instead of always starting with white.",
+        "tip2": "Inspection is extremely important on the 2×2. Practice planning the entire first face before you start solving. Once you're comfortable, try predicting which OLL case you'll get."
+      },
+      "source": {
+        "fyft": "FYFT.cz — How to solve the 2×2 cube with Ortega"
+      }
+    }
+  }
+}

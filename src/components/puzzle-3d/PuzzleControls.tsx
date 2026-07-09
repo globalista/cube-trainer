@@ -1,4 +1,4 @@
-import { useTranslation } from 'react-i18next'
+import { useI18n } from '@/i18n/I18nProvider'
 import { Play, Pause, RotateCcw, SkipForward, SkipBack } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
@@ -29,7 +29,7 @@ export function PuzzleControls({
   onSpeedChange,
   className,
 }: PuzzleControlsProps) {
-  const { t } = useTranslation()
+  const { t } = useI18n()
 
   return (
     <div className={cn('flex items-center gap-2 flex-wrap', className)}>

@@ -1,6 +1,6 @@
 import { useState, useMemo, useEffect } from 'react'
 import { useParams } from 'react-router'
-import { useTranslation } from 'react-i18next'
+import { useI18n } from '@/i18n/I18nProvider'
 import { PuzzleCube3D } from '@/components/puzzle-3d/PuzzleCube3D'
 import { PuzzleControls } from '@/components/puzzle-3d/PuzzleControls'
 import { CubeDiagram2D } from '@/components/CubeDiagram2D'
@@ -27,8 +27,7 @@ function shortAlgName(fullName: string, idx: number): string {
 /** Interactive demo page for a puzzle method — shows 3D cube + algorithm input */
 export function MethodPage({ puzzle }: { puzzle: string }) {
   const { method } = useParams()
-  const { t, i18n } = useTranslation()
-  const lang = i18n.language as 'cs' | 'en'
+  const { t, lang } = useI18n()
   const size = puzzle === 'cube-2x2' ? 2 : 3
 
   const [notation, setNotation] = useState('')

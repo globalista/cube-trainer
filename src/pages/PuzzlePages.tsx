@@ -1,8 +1,8 @@
 import { Link, Outlet, useLocation } from 'react-router'
-import { useTranslation } from 'react-i18next'
+import { useI18n } from '@/i18n/I18nProvider'
 
 export function Cube3x3Page() {
-  const { t } = useTranslation()
+  const { t } = useI18n()
   const location = useLocation()
   const isRoot = location.pathname === '/cube-3x3'
 
@@ -52,7 +52,7 @@ export function Cube3x3Page() {
 }
 
 export function Cube2x2Page() {
-  const { t } = useTranslation()
+  const { t } = useI18n()
   const location = useLocation()
   const isRoot = location.pathname === '/cube-2x2'
 
@@ -83,7 +83,7 @@ export function Cube2x2Page() {
 }
 
 export function MegaminxPage() {
-  const { t } = useTranslation()
+  const { t } = useI18n()
   const location = useLocation()
   const isRoot = location.pathname === '/megaminx'
 

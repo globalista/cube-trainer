@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router'
-import { useTranslation } from 'react-i18next'
+import { useI18n } from '@/i18n/I18nProvider'
 import { Dice3, Dice5, Pentagon, ChevronDown } from 'lucide-react'
 import { useState } from 'react'
 import { cn } from '@/lib/utils'
@@ -19,7 +19,7 @@ interface NavGroup {
 }
 
 export function Sidebar({ open, onClose }: SidebarProps) {
-  const { t } = useTranslation()
+  const { t } = useI18n()
 
   const groups: NavGroup[] = [
     {

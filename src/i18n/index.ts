@@ -1,24 +1,19 @@
-import i18n from 'i18next'
-import { initReactI18next } from 'react-i18next'
 import cs from './cs.json'
 import en from './en.json'
 
-const savedLang = typeof window !== 'undefined'
-  ? localStorage.getItem('cubesolver-lang') ?? 'cs'
-  : 'cs'
+export const messages = { cs, en } as const
 
-i18n.use(initReactI18next).init({
-  resources: {
-    cs: { translation: cs },
-    en: { translation: en },
-  },
-  lng: savedLang,
-  fallbackLng: 'cs',
-  interpolation: { escapeValue: false },
-})
+export type Lang = keyof typeof messages
 
-i18n.on('languageChanged', (lng) => {
-  localStorage.setItem('cubesolver-lang', lng)
-})
+// Helper type to get all nested keys with dot notation
+type NestedKeys<T extends Record<string, any>, P extends string = ''> = {
+  [K in keyof T]: T[K] extends Record<string, any>
+    ? NestedKeys<T[K], P extends '' ? `${K & string}` : `${P}.${K & string}`>
+    : `${P extends '' ? `${K & string}` : `${P}.${K & string}`}`
+}[keyof T]
 
-export default i18n
+export type MessageKey = NestedKeys<typeof cs>
+
+export const SUPPORTED_LANGS = Object.keys(messages) as Lang[]
+export const DEFAULT_LANG: Lang = 'cs'
+export const STORAGE_KEY = 'cubesolver-lang'

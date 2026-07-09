@@ -1,10 +1,10 @@
 import { Link } from 'react-router'
-import { useTranslation } from 'react-i18next'
+ import { useI18n } from '@/i18n/I18nProvider'
 import { Dice3, Dice5, Pentagon, ArrowRight } from 'lucide-react'
 import { HeroCube } from '@/components/puzzle-3d/HeroCube'
 
 export function Home() {
-  const { t } = useTranslation()
+  const { t } = useI18n()
 
   const puzzles = [
     {
